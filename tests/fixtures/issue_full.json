@@ -1,0 +1,58 @@
+{
+  "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+  "id": "10003",
+  "self": "https://your-domain.atlassian.net/rest/api/3/issue/10003",
+  "key": "PROJ-3",
+  "fields": {
+    "summary": "Schema base de donnees",
+    "status": {
+      "self": "https://your-domain.atlassian.net/rest/api/3/status/10001",
+      "description": "",
+      "iconUrl": "https://your-domain.atlassian.net/images/icons/statuses/inprogress.png",
+      "name": "In Progress",
+      "id": "10001",
+      "statusCategory": {
+        "self": "https://your-domain.atlassian.net/rest/api/3/statuscategory/4",
+        "id": 4,
+        "key": "indeterminate",
+        "colorName": "yellow",
+        "name": "In Progress"
+      }
+    },
+    "issuelinks": [
+      {
+        "id": "10010",
+        "self": "https://your-domain.atlassian.net/rest/api/3/issueLink/10010",
+        "type": {
+          "id": "10000",
+          "name": "Blocks",
+          "inward": "is blocked by",
+          "outward": "blocks",
+          "self": "https://your-domain.atlassian.net/rest/api/3/issueLinkType/10000"
+        },
+        "inwardIssue": {
+          "id": "10001",
+          "key": "PROJ-1",
+          "self": "https://your-domain.atlassian.net/rest/api/3/issue/10001",
+          "fields": {
+            "summary": "Cadrage technique",
+            "status": {"name": "Done"},
+            "priority": {"name": "Medium"},
+            "issuetype": {"name": "Story"}
+          }
+        }
+      }
+    ],
+    "customfield_10016": 5,
+    "customfield_10020": [
+      "com.atlassian.greenhopper.service.sprint.Sprint@1a2b3c4d[id=37,rapidViewId=5,state=ACTIVE,name=Sprint 2,startDate=2026-07-21T15:22:00.000Z,endDate=2026-08-01T01:22:00.000Z,completeDate=<null>,activatedDate=2026-07-21T15:22:00.000Z,sequence=37,goal=Ship the backend integration,synced=false,autoStartStop=false]"
+    ]
+  },
+  "names": {
+    "summary": "Summary",
+    "status": "Status",
+    "issuelinks": "Linked Issues",
+    "customfield_10016": "Estimation",
+    "customfield_10020": "Sprint"
+  }
+}

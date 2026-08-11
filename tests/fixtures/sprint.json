@@ -1,0 +1,10 @@
+{
+  "id": 37,
+  "self": "https://your-domain.atlassian.net/rest/agile/1.0/sprint/37",
+  "state": "active",
+  "name": "Sprint 2",
+  "startDate": "2026-07-21T15:22:00.000Z",
+  "endDate": "2026-08-01T01:22:00.000Z",
+  "originBoardId": 5,
+  "goal": "Ship the backend integration"
+}

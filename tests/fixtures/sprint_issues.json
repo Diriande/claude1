@@ -1,0 +1,126 @@
+{
+  "expand": "schema,names",
+  "startAt": 0,
+  "maxResults": 50,
+  "total": 2,
+  "issues": [
+    {
+      "expand": "operations,versionedRepresentations",
+      "id": "10001",
+      "self": "https://your-domain.atlassian.net/rest/api/3/issue/10001",
+      "key": "PROJ-1",
+      "fields": {
+        "summary": "Cadrage technique",
+        "status": {
+          "self": "https://your-domain.atlassian.net/rest/api/3/status/10002",
+          "description": "",
+          "iconUrl": "https://your-domain.atlassian.net/images/icons/statuses/done.png",
+          "name": "Done",
+          "id": "10002",
+          "statusCategory": {
+            "self": "https://your-domain.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
+          }
+        },
+        "issuelinks": [
+          {
+            "id": "10001",
+            "self": "https://your-domain.atlassian.net/rest/api/3/issueLink/10001",
+            "type": {
+              "id": "10000",
+              "name": "Blocks",
+              "inward": "is blocked by",
+              "outward": "blocks",
+              "self": "https://your-domain.atlassian.net/rest/api/3/issueLinkType/10000"
+            },
+            "outwardIssue": {
+              "id": "10002",
+              "key": "PROJ-2",
+              "self": "https://your-domain.atlassian.net/rest/api/3/issue/10002",
+              "fields": {
+                "summary": "API backend",
+                "status": {"name": "Done"},
+                "priority": {"name": "Medium"},
+                "issuetype": {"name": "Story"}
+              }
+            }
+          }
+        ],
+        "customfield_10016": 3
+      }
+    },
+    {
+      "expand": "operations,versionedRepresentations",
+      "id": "10002",
+      "self": "https://your-domain.atlassian.net/rest/api/3/issue/10002",
+      "key": "PROJ-2",
+      "fields": {
+        "summary": "API backend",
+        "status": {
+          "self": "https://your-domain.atlassian.net/rest/api/3/status/10001",
+          "description": "",
+          "iconUrl": "https://your-domain.atlassian.net/images/icons/statuses/inprogress.png",
+          "name": "In Progress",
+          "id": "10001",
+          "statusCategory": {
+            "self": "https://your-domain.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        },
+        "issuelinks": [
+          {
+            "id": "10001",
+            "self": "https://your-domain.atlassian.net/rest/api/3/issueLink/10001",
+            "type": {
+              "id": "10000",
+              "name": "Blocks",
+              "inward": "is blocked by",
+              "outward": "blocks",
+              "self": "https://your-domain.atlassian.net/rest/api/3/issueLinkType/10000"
+            },
+            "inwardIssue": {
+              "id": "10001",
+              "key": "PROJ-1",
+              "self": "https://your-domain.atlassian.net/rest/api/3/issue/10001",
+              "fields": {
+                "summary": "Cadrage technique",
+                "status": {"name": "Done"},
+                "priority": {"name": "Medium"},
+                "issuetype": {"name": "Story"}
+              }
+            }
+          },
+          {
+            "id": "10005",
+            "self": "https://your-domain.atlassian.net/rest/api/3/issueLink/10005",
+            "type": {
+              "id": "10001",
+              "name": "Cloners",
+              "inward": "is cloned by",
+              "outward": "clones",
+              "self": "https://your-domain.atlassian.net/rest/api/3/issueLinkType/10001"
+            },
+            "outwardIssue": {
+              "id": "10009",
+              "key": "PROJ-9",
+              "self": "https://your-domain.atlassian.net/rest/api/3/issue/10009",
+              "fields": {
+                "summary": "Clone unrelated to dependencies",
+                "status": {"name": "To Do"},
+                "priority": {"name": "Low"},
+                "issuetype": {"name": "Story"}
+              }
+            }
+          }
+        ],
+        "customfield_10016": 8
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "summary",
+    "key": "summary",
+    "name": "Summary",
+    "custom": false,
+    "schema": {"type": "string", "system": "summary"}
+  },
+  {
+    "id": "customfield_10099",
+    "key": "customfield_10099",
+    "name": "Budget",
+    "custom": true,
+    "schema": {"type": "number", "custom": "com.atlassian.jira.plugin.system.customfieldtypes:float", "customId": 10099}
+  }
+]
